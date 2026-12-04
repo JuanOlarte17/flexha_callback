@@ -2,16 +2,18 @@
 
 Proyecto educativo con formularios interactivos para registrar aprendices y mascotas.
 
-## Usar el proyecto
+## Abrir el proyecto
 
-Abre [`index.html`](./index.html) en un navegador o visita el sitio publicado en GitHub Pages. Desde la portada puedes acceder a:
+Abre el [sitio funcional en GitHub Pages](https://juanolarte17.github.io/flexha_callback/). No abras los archivos `.html` desde la vista de codigo de GitHub: esa vista muestra el codigo fuente y no ejecuta la aplicacion.
 
-- [Registro de aprendices](./ejercicios/index.html)
-- [Registro de mascotas](./ejercicios/ejercicio2.html)
-- [Ejemplo de querySelector](./ejemplos/ejemplo_queryselector.html)
+Desde el sitio puedes acceder directamente a:
 
-Los formularios guardan el último registro en el almacenamiento local del navegador (`localStorage`).
+- [Registro de aprendices](https://juanolarte17.github.io/flexha_callback/ejercicios/)
+- [Registro de mascotas](https://juanolarte17.github.io/flexha_callback/ejercicios/ejercicio2.html)
+- [Ejemplo de querySelector](https://juanolarte17.github.io/flexha_callback/ejemplos/ejemplo_queryselector.html)
 
-## Publicar en GitHub Pages
+Los formularios guardan el ultimo registro en el almacenamiento local del navegador (`localStorage`).
 
-En el repositorio, abre **Settings → Pages** y selecciona la rama `main` con la carpeta `/(root)` como origen. Al guardar, GitHub Pages publica la portada desde `index.html`.
+## Ejecutar localmente
+
+Abre `index.html` en un navegador. Los enlaces a los formularios y al ejemplo usan rutas relativas, por lo que funcionan tanto localmente como en GitHub Pages.
